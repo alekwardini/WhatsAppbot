@@ -1,0 +1,6 @@
+flask
+twilio
+openai
+pandas
+openpyxl
+gunicorn
